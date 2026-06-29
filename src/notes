@@ -1,0 +1,59 @@
+==>collection
+representing group of objects in one group of entity is called collection(heterogeneos)
+
+==>Array
+same type of elements(homogenious)
+
+==difference of array and collection
+=>in arrays we can store only same type of elements
+=>in collection we can store any type of elements
+=>size is disdavantage in array
+=>size can increase the size on its own in collection(resizable)
+=>we dont have any specific methods to perform in array
+=>we have pre defined methods in collection
+=>easy to maintain and manage elements in collection
+
+==>collection Interface
+=>pair of collection
+=>iterable
+=>collection(interface)
+list>queue=>set(class under the interface)
+
+
+
+===>Collection
+				1.public boolean add(Object);
+				2.public boolean remove(Object);
+				3.public boolean contains(Object);
+				4.public boolean isEmpty();
+				5.public int size();
+				6.public void clear();
+				7.public Object[] toArray();
+				8.public Boolean addAll(Collection);
+				9.public boolean removeAll(Collection);
+				10.public boolean containsAll(Collection);
+				11.public boolean retainAll(Collection);
+				
+				
+
+==>List
+=>List allow null values
+=>it is a indexed based collection
+=>we can perform operation with index
+3prop
+=>list allow dupicated(D)
+=>list maintains order of inseration(O)
+=>list allow null values(N)
+
+
+==>isEmpty
+it will check wheather the collect is empty or not
+==>add method 
+used to add elements to the collection
+decleared and decleared inside method
+==>remove menthod 
+remove elements from collection
+
+
+
+
